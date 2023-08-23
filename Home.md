@@ -156,7 +156,7 @@ docker-compose version 1.29.2, build 5becea4c
 
 <br>
 
-## Cloning The Astro **Project to the local machine**
+## Cloning The Impacta-Health **Project to the local machine**
 
 1. Create a new folder 
 
@@ -169,21 +169,21 @@ Create a new folder where the project will be stored
 SSH:
 
 ```bash
-git clone git@github.com:ctrlplayteam/astro-project.git
+git@github.com:Felipe007Guimaraes/Impacta-Health.git
 ```
 
 HTTPS:
 
 ```bash
-git clone https://github.com/ctrlplayteam/astro-project.git
+https://github.com/Felipe007Guimaraes/Impacta-Health.git
 ```
 
 > Make sure you have access to clone the project. If you use the SSH method to clone the project, you will need to create an new key on your  machine, and add it to your GitHub account. [How to generate SSH key](https://docs.github.com/pt/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
-3. Access the astro-project folder:
+3. Access the project folder:
 
 ```bash
-cd astro-project
+cd project
 ```
 
 4. Build project with command:
