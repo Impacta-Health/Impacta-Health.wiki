@@ -9,7 +9,6 @@ Welcome to the Impacta-Health wiki!
 
 If you are a developer, may need to install Python and/or Node in  order to build an application:<br>
 * [python.org](https://www.python.org/downloads/)
-* [nodejs.org](https://nodejs.org/en/)
 
 <br>
 
